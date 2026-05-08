@@ -1,0 +1,13 @@
+[package]
+name = "deterrencedispensed-dl"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+lto = true
+strip = "symbols"
+
+[dependencies]
+odysee-dl = { git = "https://github.com/egor-achkasov/odysee-dl" }
+regex = "1.12.3"
+ureq = "3.3.0"
